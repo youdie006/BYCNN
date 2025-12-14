@@ -1,0 +1,21 @@
+name: base_train
+horizon: 96
+batch_size: 32
+max_epochs: 100
+num_workers: 4
+
+optimizer:
+  name: adam
+  lr: 3e-4
+  weight_decay: 1e-3  # increased from 1e-4 for stronger regularization
+
+scheduler:
+  name: steplr
+  step_size: 10  # increased from 5 for slower LR decay
+  gamma: 0.8  # increased from 0.5 for gentler decay
+
+early_stopping:
+  monitor: val_mse
+  mode: min
+  patience: 10  # increased from 8 for more training time
+  min_delta: 0.0

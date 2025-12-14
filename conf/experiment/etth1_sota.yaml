@@ -1,0 +1,23 @@
+name: etth1_sota
+dataset: ETTh1
+data_path: data/ETT/ETTh1.csv
+
+# Standard benchmark split: 12:4:4 months (train:val:test)
+# This matches the official ETTh1 benchmark settings used in papers
+# Train: ~8760 samples, Val: ~2952 samples, Test: ~2880 samples
+train_val_test_months: [12, 4, 4]
+
+# Horizon sweeps reuse train configs; input window fixed to 96
+input_length: 96
+
+# Multivariate forecasting: predict all feature columns
+target_cols: ["HUFL", "HULL", "MUFL", "MULL", "LUFL", "LULL", "OT"]
+
+scaling:
+  method: standard
+  stats_from: train
+
+# Enable time features for models that use them (e.g., TimeMixer)
+use_time_features: true
+use_time_features_dec: true
+time_feature_freq: h

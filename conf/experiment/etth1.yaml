@@ -1,0 +1,10 @@
+name: etth1
+dataset: ETTh1
+data_path: data/ETT/ETTh1.csv
+input_length: 336
+train_val_test_months: [12, 4, 4]
+target_cols: ["OT"]
+
+scaling:
+  method: standard
+  stats_from: train

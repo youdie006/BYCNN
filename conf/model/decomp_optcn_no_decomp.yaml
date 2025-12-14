@@ -1,0 +1,21 @@
+name: decomp_optcn
+
+backbone:
+  channels: 512
+  num_layers: 4
+  kernel_size: 3
+  dilation_schedule: [1, 2, 4, 8, 16, 32, 64]
+  dropout: 0.2
+  operator_bank:
+    diff1: true
+    diff2: true
+    moving_average: true
+    seasonal_diff: true
+    seasonal_period: 24
+
+decomposition:
+  enabled: false
+  kernel_size: 25
+
+prediction:
+  horizon: ${train.horizon}

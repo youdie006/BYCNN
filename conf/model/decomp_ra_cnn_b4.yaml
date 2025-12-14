@@ -1,0 +1,14 @@
+name: decomp_ra_cnn
+
+# Model architecture - more blocks
+d_model: 128
+kernel_size: 51
+num_blocks: 4  # increased from 3
+patch_size: 8
+top_k: 5
+decomp_kernel: 25
+dropout: 0.1
+
+# Prediction
+prediction:
+  horizon: ${train.horizon}

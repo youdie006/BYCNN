@@ -1,0 +1,10 @@
+name: micn
+
+backbone:
+  d_model: 512
+  n_heads: 8
+  d_layers: 1
+  dropout: 0.1
+  embed: fixed  # no time features passed, use fixed/positional only
+  freq: h
+  label_len: 48

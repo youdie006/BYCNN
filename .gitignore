@@ -1,0 +1,44 @@
+# Environment / secrets
+.env
+.claude
+.AGENTS.md
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Model checkpoints (large files)
+*.ckpt
+*.pth
+*.pt
+*.h5
+*.pkl
+
+# Training outputs
+outputs/
+wandb/
+logs/
+runs/
+
+# Data (optional - uncomment if data is large)
+# data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

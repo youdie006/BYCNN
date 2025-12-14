@@ -1,0 +1,5 @@
+defaults:
+  - base
+
+horizon: 720
+batch_size: 16

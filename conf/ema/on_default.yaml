@@ -1,0 +1,5 @@
+enabled: true
+decay: 0.999
+start_step: 100
+update_interval: 1
+use_ema_for_eval: true

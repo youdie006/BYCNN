@@ -1,0 +1,18 @@
+name: timemixer
+
+backbone:
+  d_model: 512
+  d_ff: 1024
+  top_k: 5
+  e_layers: 2
+  down_sampling_window: 2
+  down_sampling_method: avg  # options: max/avg/conv
+  down_sampling_layers: 2
+  channel_independence: false
+  moving_avg: 25
+  decomp_method: moving_avg  # options: moving_avg / dft_decomp
+  use_norm: 1
+  dropout: 0.1
+  label_len: 24
+  embed: timeF
+  freq: h

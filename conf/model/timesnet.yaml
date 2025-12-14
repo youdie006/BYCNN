@@ -1,0 +1,12 @@
+name: timesnet
+
+backbone:
+  d_model: 512
+  d_ff: 2048
+  top_k: 5
+  num_kernels: 6
+  e_layers: 2
+  dropout: 0.1
+  label_len: 48
+  embed: fixed  # no time features passed, use fixed/positional only
+  freq: h

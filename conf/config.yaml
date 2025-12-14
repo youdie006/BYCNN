@@ -1,0 +1,22 @@
+defaults:
+  - experiment: etth1_sota
+  - model: decomp_optcn
+  - train: horizon_96
+  - ema: on_default  # enabled EMA for better generalization
+  - _self_
+
+seed: 2025
+output_dir: outputs
+
+wandb:
+  enabled: false
+  project: bycnn
+  mode: online  # set to "offline" to log locally without network
+  run_name: null  # override to set a custom run name
+
+hydra:
+  run:
+    dir: ${output_dir}/${now:%Y%m%d_%H%M%S}_${experiment.name}_${model.name}_H${train.horizon}
+  sweep:
+    dir: ${output_dir}/multirun/${now:%Y%m%d_%H%M%S}
+    subdir: ${experiment.name}/${model.name}_H${train.horizon}
